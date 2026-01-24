@@ -37,6 +37,13 @@ declare module 'vue-router/auto-routes' {
       { catchAll: ParamValue<false> },
       | never
     >,
+    '/auth/login': RouteRecordInfo<
+      '/auth/login',
+      '/auth/login',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
     '/projects/': RouteRecordInfo<
       '/projects/',
       '/projects',
@@ -73,6 +80,12 @@ declare module 'vue-router/auto-routes' {
     'src/pages/[...catchAll].vue': {
       routes:
         | '/[...catchAll]'
+      views:
+        | never
+    }
+    'src/pages/auth/login.vue': {
+      routes:
+        | '/auth/login'
       views:
         | never
     }
