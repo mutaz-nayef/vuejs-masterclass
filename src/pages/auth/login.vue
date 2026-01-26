@@ -2,7 +2,7 @@
 import api from '@/services/axios'
 
 const login = async () => {
-  await api.post('/api/login', {
+  await api.post('/login', {
     email: 'test@example.com',
     password: 'password',
   })
