@@ -65,11 +65,11 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
-    '/tasks/[id]': RouteRecordInfo<
-      '/tasks/[id]',
-      '/tasks/:id',
-      { id: ParamValue<true> },
-      { id: ParamValue<false> },
+    '/tasks/[slug]': RouteRecordInfo<
+      '/tasks/[slug]',
+      '/tasks/:slug',
+      { slug: ParamValue<true> },
+      { slug: ParamValue<false> },
       | never
     >,
   }
@@ -121,9 +121,9 @@ declare module 'vue-router/auto-routes' {
       views:
         | never
     }
-    'src/pages/tasks/[id].vue': {
+    'src/pages/tasks/[slug].vue': {
       routes:
-        | '/tasks/[id]'
+        | '/tasks/[slug]'
       views:
         | never
     }
