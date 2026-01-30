@@ -12,6 +12,10 @@ const getProjects = async () => {
     projects.value = response.data.projects
   } catch (error) {
     console.error(error)
+    useErrorStore().setError({
+      error: error.message,
+      customCode: error.response.status,
+    })
   }
 }
 await getProjects()

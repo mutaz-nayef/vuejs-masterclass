@@ -13,6 +13,10 @@ const getTask = async () => {
     task.value = response.data.task
   } catch (error) {
     console.error(error)
+    useErrorStore().setError({
+      error: error.message,
+      customCode: error.response.status,
+    })
   }
 }
 

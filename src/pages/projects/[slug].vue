@@ -16,6 +16,10 @@ const getProject = async () => {
     project.value = response.data.project
   } catch (error) {
     console.error(error)
+    useErrorStore().setError({
+      error: error.message,
+      customCode: error.response.status,
+    })
   }
 }
 await getProject()
